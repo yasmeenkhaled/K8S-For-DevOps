@@ -1,12 +1,10 @@
 apiVersion: v1
 kind: Pod
 metadata:
-  name: redies
-  labels:
-    app: redies
+  name: redies  ## name of pod 
 spec:
   containers:
-  - name: redies
+  - name: redies ## name of container 
     image: redis:latest
     ports:
     - containerPort: 6379
